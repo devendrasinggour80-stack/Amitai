@@ -1,0 +1,74 @@
+{
+  "hook": {
+    "file": "01-hook.wav",
+    "dur": 7.755,
+    "speech": [
+      0.06,
+      7.6
+    ],
+    "speech_len": 7.54
+  },
+  "scene1": {
+    "file": "02-scene1.wav",
+    "dur": 10.019,
+    "speech": [
+      0.06,
+      9.88
+    ],
+    "speech_len": 9.82
+  },
+  "scene2": {
+    "file": "03-scene2.wav",
+    "dur": 7.721,
+    "speech": [
+      0.06,
+      7.58
+    ],
+    "speech_len": 7.52
+  },
+  "scene3": {
+    "file": "04-scene3.wav",
+    "dur": 5.584,
+    "speech": [
+      0.06,
+      5.46
+    ],
+    "speech_len": 5.4
+  },
+  "noor": {
+    "file": "05-noor.wav",
+    "dur": 7.082,
+    "speech": [
+      0.06,
+      6.92
+    ],
+    "speech_len": 6.86
+  },
+  "scene5": {
+    "file": "06-scene5.wav",
+    "dur": 14.803,
+    "speech": [
+      0.06,
+      14.64
+    ],
+    "speech_len": 14.58
+  },
+  "scene6": {
+    "file": "07-scene6.wav",
+    "dur": 8.742,
+    "speech": [
+      0.08,
+      8.62
+    ],
+    "speech_len": 8.54
+  },
+  "close": {
+    "file": "08-close.wav",
+    "dur": 4.725,
+    "speech": [
+      0.06,
+      4.58
+    ],
+    "speech_len": 4.52
+  }
+}

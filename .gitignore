@@ -1,0 +1,3 @@
+# render artifacts (regenerate with tools/)
+build/
+audio/*.wav
